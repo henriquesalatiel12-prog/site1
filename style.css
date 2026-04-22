@@ -1,1 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
 
+header {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.banner {
+  background: url('https://via.placeholder.com/1200x400') center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.banner button {
+  padding: 10px 20px;
+  border: none;
+  background: red;
+  color: white;
+  cursor: pointer;
+}
+
+.produtos {
+  padding: 40px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.sobre {
+  background: #222;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: white;
+}
